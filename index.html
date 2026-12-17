@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUZTEN | Camisas</title>
+<meta name="description" content="LUZTEN: camisas para el día a día y para las ocasiones que importan. Elige la tuya y pídela por WhatsApp.">
+<meta property="og:title" content="LUZTEN | Camisas">
+<meta property="og:description" content="Camisas que se sienten tan bien como se ven. Pide la tuya por WhatsApp.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111111'/%3E%3Ctext x='32' y='44' font-family='Arial Black,Arial,sans-serif' font-size='34' font-weight='900' text-anchor='middle' fill='%23FAFAF7'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ground: #FAFAF7;
+    --surface: #FFFFFF;
+    --ink: #111111;
+    --muted: #5A5A55;
+    --line: #E2DFD8;
+    --tint: #E8E4DC;
+    --accent: #1F4D3A;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--ground); color: var(--ink); font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3, .brand { font-family: Syne, Inter, sans-serif; }
+  a { color: var(--ink); }
+  a:hover { color: var(--accent); }
+  .wrap { max-width: 1240px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 14px 26px; border-radius: 999px; font-weight: 600; font-size: 16px; text-decoration: none; transition: background-color .15s, color .15s; }
+  .btn-dark { background: var(--ink); color: var(--ground); }
+  .btn-dark:hover { background: var(--accent); color: #FFFFFF; }
+  .btn-line { border: 1.5px solid var(--ink); color: var(--ink); }
+  .btn-line:hover { background: var(--ink); color: var(--ground); }
+  .eyebrow { margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+
+  .topbar { margin: 0; background: var(--ink); color: var(--ground); text-align: center; font-size: 13px; font-weight: 500; letter-spacing: .04em; padding: 10px 16px; }
+  header { border-bottom: 1px solid var(--line); background: var(--ground); position: sticky; top: 0; z-index: 10; }
+  .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 16px; padding-bottom: 16px; }
+  .brand { font-weight: 800; font-size: 26px; letter-spacing: .1em; text-decoration: none; }
+  .nav-links { display: flex; align-items: center; gap: 28px; font-size: 15px; font-weight: 500; }
+  .nav-links a.txt { text-decoration: none; }
+  .nav-links .btn { min-height: 44px; padding: 10px 18px; font-size: 15px; }
+
+  .hero { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding-top: 56px; padding-bottom: 72px; }
+  .hero-text { flex: 3 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+  .hero h1 { margin: 0; font-size: clamp(40px, 4.6vw, 64px); line-height: 1.02; letter-spacing: -.02em; font-weight: 800; }
+  .hero p.lead { margin: 0; font-size: 18px; line-height: 1.6; color: var(--muted); max-width: 500px; }
+  .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px; }
+  .hero-art { flex: 2 1 360px; min-width: 0; background: var(--tint); border-radius: 8px; aspect-ratio: 4 / 5; max-height: 640px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  .hero-art svg { width: 92%; height: auto; }
+
+  .perks { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--surface); }
+  .perks .wrap { display: flex; flex-wrap: wrap; gap: 24px; padding-top: 28px; padding-bottom: 28px; }
+  .perk { flex: 1 1 240px; display: flex; flex-direction: column; gap: 4px; }
+  .perk strong { font-size: 16px; }
+  .perk span { font-size: 14px; line-height: 1.5; color: var(--muted); }
+
+  [hidden] { display: none !important; }
+  .block { padding-top: 88px; padding-bottom: 88px; }
+  .block-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 40px; }
+  .block-head h2, .how h2 { margin: 0; font-size: clamp(32px, 4vw, 52px); line-height: 1; font-weight: 800; }
+  .block-head p { margin: 0; font-size: 15px; color: var(--muted); }
+
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 24px; }
+  .card { display: flex; flex-direction: column; gap: 12px; }
+  .card-art { aspect-ratio: 4 / 5; background: var(--tint); border-radius: 8px; display: flex; align-items: center; justify-content: center; }
+  .card-art svg { width: 70%; height: auto; }
+  .card-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .card h3 { margin: 0; font-size: 19px; font-weight: 700; }
+  .price { font-size: 15px; font-weight: 600; white-space: nowrap; }
+  .card p { margin: 0; font-size: 14px; color: var(--muted); }
+  .card .btn { min-height: 46px; padding: 12px 16px; font-size: 15px; }
+
+  .how { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .steps { display: flex; flex-wrap: wrap; gap: 32px; margin-top: 40px; }
+  .step { flex: 1 1 280px; display: flex; flex-direction: column; gap: 10px; border-top: 2px solid var(--ink); padding-top: 20px; }
+  .step .n { font-family: Syne, sans-serif; font-size: 15px; font-weight: 700; color: var(--accent); }
+  .step h3 { margin: 0; font-size: 22px; font-weight: 700; }
+  .step p { margin: 0; font-size: 16px; line-height: 1.55; color: var(--muted); }
+
+  .cta { background: var(--accent); color: #FFFFFF; }
+  .cta .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 40px; padding-top: 96px; padding-bottom: 96px; }
+  .cta-text { flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+  .cta h2 { margin: 0; font-size: clamp(34px, 4.6vw, 60px); line-height: 1; font-weight: 800; }
+  .cta-text p { margin: 0; font-size: 18px; line-height: 1.55; color: #E6EFEA; }
+  .cta-box { flex: 0 1 360px; display: flex; flex-direction: column; gap: 12px; font-size: 16px; }
+  .cta-box p { margin: 0; }
+  .cta-box a { color: #FFFFFF; }
+  .cta-box .btn { margin-top: 8px; background: #FFFFFF; color: var(--ink); }
+  .cta-box .btn:hover { background: var(--ground); color: var(--accent); }
+
+  footer { background: var(--ink); color: #C9C6BF; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding-top: 32px; padding-bottom: 32px; font-size: 14px; }
+  footer .brand { font-size: 20px; color: var(--ground); }
+
+  .sr-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+  @media (max-width: 900px) {
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 600px) {
+    .nav-links a.txt { display: none; }
+    .grid { grid-template-columns: minmax(0, 1fr); }
+    .block { padding-top: 64px; padding-bottom: 64px; }
+    .hero { padding-top: 32px; gap: 32px; }
+    .cta .wrap { padding-top: 64px; padding-bottom: 64px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Dibujos de las camisas (se reutilizan en toda la página) -->
+<svg class="sr-defs" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="plaid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#2F5D50"/>
+      <rect x="0" y="8" width="24" height="8" fill="#2B4C7E" opacity=".75"/>
+      <rect x="8" y="0" width="8" height="24" fill="#2B4C7E" opacity=".6"/>
+      <rect x="11" y="0" width="2" height="24" fill="#E8E4DC" opacity=".35"/>
+      <rect x="0" y="11" width="24" height="2" fill="#E8E4DC" opacity=".35"/>
+    </pattern>
+    <pattern id="print" width="22" height="22" patternUnits="userSpaceOnUse">
+      <rect width="22" height="22" fill="#1F1F1F"/>
+      <circle cx="5" cy="6" r="2.2" fill="#E8E4DC"/>
+      <path d="M14 14 l3 -3 l3 3 l-3 3 z" fill="#C9A86A"/>
+    </pattern>
+    <symbol id="shirt-long" viewBox="0 0 200 220">
+      <path d="M78 18 L42 32 L20 170 L40 174 L56 84 L56 205 Q100 212 144 205 L144 84 L160 174 L180 170 L158 32 L122 18 Q100 30 78 18 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M100 40 L100 207" stroke="var(--line)" stroke-width="1.4"/>
+      <path d="M78 18 L100 40 L86 52 L70 26 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M122 18 L100 40 L114 52 L130 26 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.6" stroke-linejoin="round"/>
+      <rect x="64" y="84" width="22" height="24" rx="2" fill="none" stroke="var(--line)" stroke-width="1.3"/>
+      <g fill="var(--line)"><circle cx="104" cy="62" r="2.3"/><circle cx="104" cy="92" r="2.3"/><circle cx="104" cy="122" r="2.3"/><circle cx="104" cy="152" r="2.3"/><circle cx="104" cy="182" r="2.3"/></g>
+      <path d="M22 158 L41 162" stroke="var(--line)" stroke-width="1.3"/>
+      <path d="M178 158 L159 162" stroke="var(--line)" stroke-width="1.3"/>
+    </symbol>
+    <symbol id="shirt-short" viewBox="0 0 200 220">
+      <path d="M78 18 L42 32 L16 92 L44 106 L56 84 L56 205 Q100 212 144 205 L144 84 L156 106 L184 92 L158 32 L122 18 Q100 30 78 18 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M100 40 L100 207" stroke="var(--line)" stroke-width="1.4"/>
+      <path d="M78 18 L100 40 L86 52 L70 26 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M122 18 L100 40 L114 52 L130 26 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.6" stroke-linejoin="round"/>
+      <g fill="var(--line)"><circle cx="104" cy="62" r="2.3"/><circle cx="104" cy="92" r="2.3"/><circle cx="104" cy="122" r="2.3"/><circle cx="104" cy="152" r="2.3"/><circle cx="104" cy="182" r="2.3"/></g>
+    </symbol>
+    <symbol id="shirt-mao" viewBox="0 0 200 220">
+      <path d="M78 18 L42 32 L20 170 L40 174 L56 84 L56 205 Q100 212 144 205 L144 84 L160 174 L180 170 L158 32 L122 18 Q100 30 78 18 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M78 18 Q100 30 122 18 L122 28 Q100 40 78 28 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M100 34 L100 207" stroke="var(--line)" stroke-width="1.4"/>
+      <g fill="var(--line)"><circle cx="104" cy="56" r="2.3"/><circle cx="104" cy="88" r="2.3"/><circle cx="104" cy="120" r="2.3"/><circle cx="104" cy="152" r="2.3"/><circle cx="104" cy="184" r="2.3"/></g>
+      <path d="M22 158 L41 162" stroke="var(--line)" stroke-width="1.3"/>
+      <path d="M178 158 L159 162" stroke="var(--line)" stroke-width="1.3"/>
+    </symbol>
+  </defs>
+</svg>
+
+<p class="topbar">Pedidos por WhatsApp · Te ayudamos con tu talla</p>
+
+<header>
+  <div class="wrap nav">
+    <a href="#inicio" class="brand" aria-label="LUZTEN, inicio">LUZTEN</a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="#coleccion" class="txt">Colección</a>
+      <a href="#comprar" class="txt">Cómo comprar</a>
+      <a href="#pedido" class="btn btn-dark" data-wa="Hola LUZTEN, quiero hacer un pedido">Pedir por WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="inicio" class="wrap hero">
+    <div class="hero-text">
+      <p class="eyebrow">Nueva colección</p>
+      <h1>Camisas que se sienten tan bien como se ven.</h1>
+      <p class="lead">Diseños para el día a día y para las ocasiones que importan. Elige la tuya y pídela por WhatsApp en minutos.</p>
+      <div class="hero-ctas">
+        <a href="#coleccion" class="btn btn-dark">Ver colección</a>
+        <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero hacer un pedido">Pedir por WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <svg viewBox="0 0 600 640" role="img" aria-label="Tres camisas LUZTEN: arena, denim y blanca">
+        <use href="#shirt-long" x="20" y="90" width="330" height="363" transform="rotate(-9 185 270)" style="--fill:#D9C7A7;--line:#8C7655"/>
+        <use href="#shirt-long" x="250" y="70" width="330" height="363" transform="rotate(8 415 250)" style="--fill:#5B7BA6;--line:#2E4466"/>
+        <use href="#shirt-long" x="125" y="200" width="350" height="385" style="--fill:#F7F5EF;--line:#9C978C"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="perks" aria-label="Ventajas">
+    <div class="wrap">
+      <div class="perk"><strong>Pedidos por WhatsApp</strong><span>Te atendemos directamente, sin formularios ni registros.</span></div>
+      <div class="perk"><strong>Te ayudamos con tu talla</strong><span>Cuéntanos tus medidas y te recomendamos la ideal.</span></div>
+      <div class="perk"><strong>Envíos</strong><span>Pregúntanos por envíos a tu ciudad.</span></div>
+    </div>
+  </section>
+
+  <section id="coleccion" class="wrap block">
+    <div class="block-head">
+      <h2>La colección</h2>
+      <p>Escríbenos para confirmar tallas y colores disponibles.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="card-art"><svg viewBox="0 0 200 220" role="img" aria-label="Camisa Oxford blanca"><use href="#shirt-long" style="--fill:#F7F5EF;--line:#9C978C"/></svg></div>
+        <div class="card-row"><h3>Camisa Oxford</h3><span class="price">Consulta precio</span></div>
+        <p>Blanca · Manga larga</p>
+        <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero la Camisa Oxford blanca. ¿Qué tallas tienen?">Pedir esta camisa</a>
+      </article>
+      <article class="card">
+        <div class="card-art"><svg viewBox="0 0 200 220" role="img" aria-label="Camisa de lino color arena"><use href="#shirt-long" style="--fill:#D9C7A7;--line:#8C7655"/></svg></div>
+        <div class="card-row"><h3>Camisa de lino</h3><span class="price">Consulta precio</span></div>
+        <p>Arena · Manga larga</p>
+        <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero la Camisa de lino arena. ¿Qué tallas tienen?">Pedir esta camisa</a>
+      </article>
+      <article class="card">
+        <div class="card-art"><svg viewBox="0 0 200 220" role="img" aria-label="Camisa a cuadros verde y azul"><use href="#shirt-long" style="--fill:url(#plaid);--line:#1C2F3F"/></svg></div>
+        <div class="card-row"><h3>Camisa a cuadros</h3><span class="price">Consulta precio</span></div>
+        <p>Verde y azul · Manga larga</p>
+        <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero la Camisa a cuadros verde y azul. ¿Qué tallas tienen?">Pedir esta camisa</a>
+      </article>
+      <article class="card">
+        <div class="card-art"><svg viewBox="0 0 200 220" role="img" aria-label="Camisa denim azul"><use href="#shirt-long" style="--fill:#5B7BA6;--line:#2E4466"/></svg></div>
+        <div class="card-row"><h3>Camisa denim</h3><span class="price">Consulta precio</span></div>
+        <p>Azul medio · Manga larga</p>
+        <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero la Camisa denim azul. ¿Qué tallas tienen?">Pedir esta camisa</a>
+      </article>
+      <article class="card">
+        <div class="card-art"><svg viewBox="0 0 200 220" role="img" aria-label="Camisa estampada negra de manga corta"><use href="#shirt-short" style="--fill:url(#print);--line:#000000"/></svg></div>
+        <div class="card-row"><h3>Camisa estampada</h3><span class="price">Consulta precio</span></div>
+        <p>Negra · Manga corta</p>
+        <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero la Camisa estampada negra. ¿Qué tallas tienen?">Pedir esta camisa</a>
+      </article>
+      <article class="card">
+        <div class="card-art"><svg viewBox="0 0 200 220" role="img" aria-label="Camisa blanca de cuello mao"><use href="#shirt-mao" style="--fill:#F7F5EF;--line:#9C978C"/></svg></div>
+        <div class="card-row"><h3>Camisa cuello mao</h3><span class="price">Consulta precio</span></div>
+        <p>Blanca · Manga larga</p>
+        <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero la Camisa cuello mao blanca. ¿Qué tallas tienen?">Pedir esta camisa</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="comprar" class="how">
+    <div class="wrap block">
+      <h2>Comprar es así de fácil</h2>
+      <div class="steps">
+        <div class="step"><span class="n">01</span><h3>Elige tu camisa</h3><p>Mira la colección y escoge el modelo, el color y la talla.</p></div>
+        <div class="step"><span class="n">02</span><h3>Escríbenos</h3><p>Mándanos un WhatsApp con lo que elegiste. Te confirmamos disponibilidad y total.</p></div>
+        <div class="step"><span class="n">03</span><h3>Recíbela</h3><p>Pagas como prefieras y te la enviamos.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pedido" class="cta">
+    <div class="wrap">
+      <div class="cta-text">
+        <h2>¿Ya elegiste? Escríbenos y te la apartamos.</h2>
+        <p>Dinos qué camisa y qué talla quieres. Te respondemos con el total y el envío.</p>
+      </div>
+      <div class="cta-box">
+        <p id="wa-line" hidden><strong>WhatsApp:</strong> <a id="wa-link" href="#pedido"></a></p>
+        <p id="ig-line" hidden><strong>Instagram:</strong> <a id="ig-link" href="#pedido" target="_blank" rel="noopener"></a></p>
+        <p id="soon-line">Muy pronto publicaremos aquí nuestros canales para pedidos.</p>
+        <a href="#pedido" id="wa-main" class="btn" data-wa="Hola LUZTEN, quiero hacer un pedido" hidden>Escribir por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="brand">LUZTEN</span>
+    <span>Colombia · © <span id="year">2026</span> LUZTEN</span>
+  </div>
+</footer>
+
+<script>
+  /* ================= CONFIGURACIÓN =================
+     whatsapp: número con indicativo de país, sin "+", espacios ni guiones.
+               Ejemplo: "573001234567"
+     instagram: usuario sin "@". Ejemplo: "luzten.co"
+     Con el número puesto, todos los botones de pedido abren
+     WhatsApp con el mensaje de la camisa elegida.
+  ================================================== */
+  const LUZTEN = {
+    whatsapp: "",
+    instagram: ""
+  };
+
+  (function () {
+    const wa = (LUZTEN.whatsapp || "").replace(/\D/g, "");
+    const ig = (LUZTEN.instagram || "").replace(/^@/, "").trim();
+
+    if (wa) {
+      document.querySelectorAll("[data-wa]").forEach(function (a) {
+        a.href = "https://wa.me/" + wa + "?text=" + encodeURIComponent(a.dataset.wa);
+        a.target = "_blank";
+        a.rel = "noopener";
+      });
+      const pretty = wa.startsWith("57") && wa.length === 12
+        ? "+57 " + wa.slice(2, 5) + " " + wa.slice(5, 8) + " " + wa.slice(8)
+        : "+" + wa;
+      const link = document.getElementById("wa-link");
+      link.textContent = pretty;
+      link.href = "https://wa.me/" + wa;
+      link.target = "_blank";
+      link.rel = "noopener";
+      document.getElementById("wa-line").hidden = false;
+      document.getElementById("wa-main").hidden = false;
+    }
+    if (ig) {
+      const link = document.getElementById("ig-link");
+      link.textContent = "@" + ig;
+      link.href = "https://instagram.com/" + encodeURIComponent(ig);
+      document.getElementById("ig-line").hidden = false;
+    }
+    if (wa || ig) document.getElementById("soon-line").hidden = true;
+    document.getElementById("year").textContent = new Date().getFullYear();
+  })();
+</script>
+</body>
+</html>
