@@ -8,113 +8,174 @@
 <meta property="og:title" content="LUZTEN | Camisas">
 <meta property="og:description" content="Camisas que se sienten tan bien como se ven. Pide la tuya por WhatsApp.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#111111">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111111'/%3E%3Ctext x='32' y='44' font-family='Arial Black,Arial,sans-serif' font-size='34' font-weight='900' text-anchor='middle' fill='%23FAFAF7'%3EL%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#1B1F3B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B1F3B'/%3E%3Ccircle cx='46' cy='18' r='7' fill='%23FFC94A'/%3E%3Ctext x='28' y='46' font-family='Arial Black,Arial,sans-serif' font-size='32' font-weight='900' text-anchor='middle' fill='%23EEF1F4'%3EL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<script>
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.documentElement.classList.add("js-motion");
+  }
+</script>
 <style>
   :root {
-    --ground: #FAFAF7;
+    --ground: #EEF1F4;
     --surface: #FFFFFF;
-    --ink: #111111;
-    --muted: #5A5A55;
-    --line: #E2DFD8;
-    --tint: #E8E4DC;
-    --accent: #1F4D3A;
+    --ink: #1B1F3B;
+    --muted: #555B73;
+    --line: #D5DAE3;
+    --light: #FFC94A;
+    --denim: #3D5A9E;
+    --item: clamp(250px, 72vw, 300px);
+    --gap: 14vw;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  body { margin: 0; background: var(--ground); color: var(--ink); font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
-  h1, h2, h3, .brand { font-family: Syne, Inter, sans-serif; }
+  body { margin: 0; background: var(--ground); color: var(--ink); font-family: "Instrument Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  h1, h2, h3, .brand { font-family: Syne, "Instrument Sans", sans-serif; }
   a { color: var(--ink); }
-  a:hover { color: var(--accent); }
+  a:hover { color: var(--denim); }
+  a:focus-visible { outline: 3px solid var(--denim); outline-offset: 3px; border-radius: 6px; }
+  [hidden] { display: none !important; }
   .wrap { max-width: 1240px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
-  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 14px 26px; border-radius: 999px; font-weight: 600; font-size: 16px; text-decoration: none; transition: background-color .15s, color .15s; }
-  .btn-dark { background: var(--ink); color: var(--ground); }
-  .btn-dark:hover { background: var(--accent); color: #FFFFFF; }
-  .btn-line { border: 1.5px solid var(--ink); color: var(--ink); }
-  .btn-line:hover { background: var(--ink); color: var(--ground); }
-  .eyebrow { margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
 
-  .topbar { margin: 0; background: var(--ink); color: var(--ground); text-align: center; font-size: 13px; font-weight: 500; letter-spacing: .04em; padding: 10px 16px; }
-  header { border-bottom: 1px solid var(--line); background: var(--ground); position: sticky; top: 0; z-index: 10; }
-  .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 16px; padding-bottom: 16px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 14px 26px; border-radius: 999px; font-weight: 600; font-size: 16px; text-decoration: none; transition: background-color .2s, color .2s, transform .2s; }
+  .btn-ink { background: var(--ink); color: #FFFFFF; }
+  .btn-ink:hover { background: var(--denim); color: #FFFFFF; }
+  .btn-line { border: 1.5px solid var(--ink); color: var(--ink); }
+  .btn-line:hover { background: var(--ink); color: #FFFFFF; }
+
+  /* Barra superior y navegación */
+  .topbar { margin: 0; background: var(--ink); color: var(--ground); text-align: center; font-size: 14px; font-weight: 500; padding: 10px 16px; }
+  .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
   .brand { font-weight: 800; font-size: 26px; letter-spacing: .1em; text-decoration: none; }
   .nav-links { display: flex; align-items: center; gap: 28px; font-size: 15px; font-weight: 500; }
-  .nav-links a.txt { text-decoration: none; }
+  .nav-links .txt { text-decoration: none; }
   .nav-links .btn { min-height: 44px; padding: 10px 18px; font-size: 15px; }
 
-  .hero { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding-top: 56px; padding-bottom: 72px; }
-  .hero-text { flex: 3 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
-  .hero h1 { margin: 0; font-size: clamp(40px, 4.6vw, 64px); line-height: 1.02; letter-spacing: -.02em; font-weight: 800; }
-  .hero p.lead { margin: 0; font-size: 18px; line-height: 1.6; color: var(--muted); max-width: 500px; }
-  .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px; }
-  .hero-art { flex: 2 1 360px; min-width: 0; background: var(--tint); border-radius: 8px; aspect-ratio: 4 / 5; max-height: 640px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-  .hero-art svg { width: 92%; height: auto; }
+  /* Portada */
+  .hero { display: flex; flex-wrap: wrap; align-items: center; gap: 40px; padding-top: 32px; padding-bottom: 72px; }
+  .hero-text { flex: 3 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+  .hero h1 { margin: 0; font-size: clamp(42px, 6vw, 88px); line-height: .98; letter-spacing: -.025em; font-weight: 800; max-width: 11ch; }
+  .lead { margin: 0; font-size: 19px; line-height: 1.6; color: var(--muted); max-width: 30em; }
+  .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 4px; }
+  .hero-art { flex: 2 1 380px; min-width: 0; position: relative; aspect-ratio: 5 / 6; max-height: 620px; overflow: hidden; }
+  .hero-glow { position: absolute; left: 50%; top: 52%; width: 120%; aspect-ratio: 1; transform: translate(-50%, -50%); background: radial-gradient(circle, rgba(255, 201, 74, .62) 0%, rgba(255, 201, 74, .22) 38%, rgba(255, 201, 74, 0) 66%); pointer-events: none; }
+  .hero-rail { position: absolute; left: 4%; right: 4%; top: 12%; height: 6px; border-radius: 3px; background: var(--ink); }
+  .hero-rail::before, .hero-rail::after { content: ""; position: absolute; top: -40px; width: 6px; height: 46px; background: var(--ink); border-radius: 3px; }
+  .hero-rail::before { left: 6%; }
+  .hero-rail::after { right: 6%; }
+  .hero .drop { position: absolute; top: calc(12% + 1px); width: 46%; }
+  .hero .d1 { left: 2%; z-index: 1; }
+  .hero .d2 { left: 52%; z-index: 1; }
+  .hero .d3 { left: 27%; z-index: 2; }
+  .swing, .sway { transform-origin: 50% 0; }
+  .sway svg { display: block; width: 100%; height: auto; }
 
+  /* Ventajas */
   .perks { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--surface); }
-  .perks .wrap { display: flex; flex-wrap: wrap; gap: 24px; padding-top: 28px; padding-bottom: 28px; }
+  .perks .wrap { display: flex; flex-wrap: wrap; gap: 24px 40px; padding-top: 28px; padding-bottom: 28px; }
   .perk { flex: 1 1 240px; display: flex; flex-direction: column; gap: 4px; }
   .perk strong { font-size: 16px; }
-  .perk span { font-size: 14px; line-height: 1.5; color: var(--muted); }
+  .perk span { font-size: 15px; line-height: 1.5; color: var(--muted); }
 
-  [hidden] { display: none !important; }
-  .block { padding-top: 88px; padding-bottom: 88px; }
-  .block-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 40px; }
-  .block-head h2, .how h2 { margin: 0; font-size: clamp(32px, 4vw, 52px); line-height: 1; font-weight: 800; }
-  .block-head p { margin: 0; font-size: 15px; color: var(--muted); }
+  /* Perchero */
+  .rack { position: relative; }
+  .rack-sticky { position: relative; display: flex; flex-direction: column; overflow: hidden; padding-top: 72px; padding-bottom: 40px; }
+  .rack-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; margin-bottom: 36px; width: 100%; }
+  .rack-head h2 { margin: 0; font-size: clamp(34px, 4.4vw, 60px); line-height: 1; font-weight: 800; }
+  .rack-head p { margin: 0; font-size: 16px; color: var(--muted); }
+  .rack-count { font-family: Syne, sans-serif; font-weight: 700; font-size: 18px; }
+  .rack-stage { position: relative; }
+  .rack-light { position: absolute; left: 50%; top: 40%; width: min(88vw, 760px); aspect-ratio: 1; transform: translate(-50%, -50%); background: radial-gradient(circle, rgba(255, 201, 74, .58) 0%, rgba(255, 201, 74, .18) 40%, rgba(255, 201, 74, 0) 66%); pointer-events: none; }
+  .rack-rail { position: relative; height: 6px; background: var(--ink); border-radius: 3px; margin: 0 4vw; z-index: 1; }
+  .rack-track { position: relative; display: flex; gap: var(--gap); margin-top: -3px; padding: 0 calc(50% - var(--item) / 2) 8px; }
+  .rack-item { flex: none; width: var(--item); display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; transform-origin: 50% 0; }
+  .rack-item .sway svg { width: var(--item); height: min(44svh, 430px); }
+  .rack-info { display: flex; flex-direction: column; align-items: center; gap: 6px; margin-top: 6px; transition: opacity .25s; }
+  .rack-item h3 { margin: 0; font-size: 24px; font-weight: 700; }
+  .rack-item p { margin: 0; font-size: 15px; color: var(--muted); }
+  .rack-item .price { font-weight: 600; font-size: 16px; }
+  .rack-item .btn { margin-top: 8px; }
+  .rack-bar { height: 3px; background: var(--line); border-radius: 2px; margin: 28px auto 0; width: min(320px, 60vw); overflow: hidden; }
+  .rack-bar span { display: block; height: 100%; background: var(--ink); transform-origin: left; transform: scaleX(0); }
+  .hint-static { display: none; }
 
-  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 24px; }
-  .card { display: flex; flex-direction: column; gap: 12px; }
-  .card-art { aspect-ratio: 4 / 5; background: var(--tint); border-radius: 8px; display: flex; align-items: center; justify-content: center; }
-  .card-art svg { width: 70%; height: auto; }
-  .card-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
-  .card h3 { margin: 0; font-size: 19px; font-weight: 700; }
-  .price { font-size: 15px; font-weight: 600; white-space: nowrap; }
-  .card p { margin: 0; font-size: 14px; color: var(--muted); }
-  .card .btn { min-height: 46px; padding: 12px 16px; font-size: 15px; }
+  /* Sin animación: el perchero se desliza con el dedo o el mouse */
+  html:not(.js-motion) .rack-track { overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 24px 16px; gap: 32px; }
+  html:not(.js-motion) .rack-item { scroll-snap-align: center; }
+  html:not(.js-motion) .rack-bar, html:not(.js-motion) .rack-count, html:not(.js-motion) .hint-motion { display: none; }
+  html:not(.js-motion) .hint-static { display: block; }
 
+  /* Con animación: el perchero queda fijo y avanza al bajar */
+  .js-motion .rack-sticky { position: sticky; top: 0; height: 100vh; height: 100svh; justify-content: center; padding-top: 24px; padding-bottom: 24px; }
+  .js-motion .rack-track { will-change: transform; }
+  .js-motion .rack-item { opacity: calc(1 - .55 * var(--d, 0)); transform: scale(calc(1 - .12 * var(--d, 0))); }
+  .js-motion .rack-info { opacity: calc(1 - 1.4 * var(--d, 0)); }
+
+  /* Pasos */
   .how { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .steps { display: flex; flex-wrap: wrap; gap: 32px; margin-top: 40px; }
-  .step { flex: 1 1 280px; display: flex; flex-direction: column; gap: 10px; border-top: 2px solid var(--ink); padding-top: 20px; }
-  .step .n { font-family: Syne, sans-serif; font-size: 15px; font-weight: 700; color: var(--accent); }
-  .step h3 { margin: 0; font-size: 22px; font-weight: 700; }
-  .step p { margin: 0; font-size: 16px; line-height: 1.55; color: var(--muted); }
+  .how .wrap { padding-top: 88px; padding-bottom: 88px; }
+  .how h2 { margin: 0; font-size: clamp(34px, 4.4vw, 60px); line-height: 1; font-weight: 800; }
+  .steps { position: relative; display: flex; flex-wrap: wrap; gap: 32px; margin-top: 48px; padding-top: 28px; --p: 1; }
+  .steps-line { position: absolute; left: 0; right: 0; top: 0; height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+  .steps-line span { display: block; height: 100%; background: var(--ink); transform-origin: left; transform: scaleX(var(--p)); }
+  .js-motion .steps { --p: 0; }
+  .step { flex: 1 1 260px; display: flex; flex-direction: column; gap: 10px; }
+  .step .n { font-family: Syne, sans-serif; font-size: 16px; font-weight: 700; color: var(--denim); }
+  .step h3 { margin: 0; font-size: 24px; font-weight: 700; }
+  .step p { margin: 0; font-size: 16px; line-height: 1.55; color: var(--muted); max-width: 32ch; }
 
-  .cta { background: var(--accent); color: #FFFFFF; }
-  .cta .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 40px; padding-top: 96px; padding-bottom: 96px; }
-  .cta-text { flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
-  .cta h2 { margin: 0; font-size: clamp(34px, 4.6vw, 60px); line-height: 1; font-weight: 800; }
-  .cta-text p { margin: 0; font-size: 18px; line-height: 1.55; color: #E6EFEA; }
-  .cta-box { flex: 0 1 360px; display: flex; flex-direction: column; gap: 12px; font-size: 16px; }
+  /* Llamado final */
+  .cta { position: relative; overflow: hidden; background: var(--ink); color: #FFFFFF; }
+  .cta-glow { position: absolute; right: -10%; top: -40%; width: 70vw; max-width: 900px; aspect-ratio: 1; background: radial-gradient(circle, rgba(255, 201, 74, .42) 0%, rgba(255, 201, 74, .1) 42%, rgba(255, 201, 74, 0) 66%); pointer-events: none; }
+  .cta .wrap { position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 40px; padding-top: 104px; padding-bottom: 104px; }
+  .cta-text { flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+  .cta h2 { margin: 0; font-size: clamp(36px, 5vw, 68px); line-height: 1; font-weight: 800; max-width: 14ch; }
+  .cta-text p { margin: 0; font-size: 18px; line-height: 1.55; color: #D3D7E6; max-width: 34em; }
+  .cta-box { flex: 0 1 340px; display: flex; flex-direction: column; gap: 12px; font-size: 16px; }
   .cta-box p { margin: 0; }
   .cta-box a { color: #FFFFFF; }
-  .cta-box .btn { margin-top: 8px; background: #FFFFFF; color: var(--ink); }
-  .cta-box .btn:hover { background: var(--ground); color: var(--accent); }
+  .cta-box a:focus-visible, .cta .btn:focus-visible { outline-color: var(--light); }
+  .cta .btn { margin-top: 8px; background: var(--light); color: var(--ink); }
+  .cta .btn:hover { background: #FFFFFF; color: var(--ink); }
 
-  footer { background: var(--ink); color: #C9C6BF; }
+  footer { background: var(--ink); color: #B9BED3; border-top: 1px solid #2C3157; }
   footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding-top: 32px; padding-bottom: 32px; font-size: 14px; }
-  footer .brand { font-size: 20px; color: var(--ground); }
+  footer .brand { font-size: 20px; color: #FFFFFF; }
 
   .sr-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
 
-  @media (max-width: 900px) {
-    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* Entrada de la portada: el riel aparece y las camisas caen y se mecen */
+  @keyframes rail-in { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes drop { from { transform: translateY(-150%); } to { transform: translateY(0); } }
+  @keyframes settle { 0% { transform: rotate(12deg); } 28% { transform: rotate(-8deg); } 52% { transform: rotate(4.5deg); } 74% { transform: rotate(-2deg); } 100% { transform: rotate(0deg); } }
+  @keyframes rise { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+  @keyframes glow-in { from { opacity: 0; } to { opacity: 1; } }
+  .js-motion .hero-rail { animation: rail-in .7s cubic-bezier(.6, 0, .2, 1) .15s both; transform-origin: left center; }
+  .js-motion .hero .drop { animation: drop .75s cubic-bezier(.25, .9, .3, 1.12) both; animation-delay: calc(.45s + var(--i) * .16s); }
+  .js-motion .hero .swing { animation: settle 1.9s cubic-bezier(.3, .6, .4, 1) both; animation-delay: calc(1s + var(--i) * .16s); }
+  .js-motion .hero-glow { animation: glow-in 1.4s ease-out 1.1s both; }
+  .js-motion .hero-text > * { animation: rise .8s cubic-bezier(.2, .8, .2, 1) both; animation-delay: calc(.05s + var(--j) * .09s); }
+
+  @media (min-width: 760px) {
+    :root { --item: clamp(300px, 27vw, 380px); --gap: 7vw; }
   }
   @media (max-width: 600px) {
-    .nav-links a.txt { display: none; }
-    .grid { grid-template-columns: minmax(0, 1fr); }
-    .block { padding-top: 64px; padding-bottom: 64px; }
-    .hero { padding-top: 32px; gap: 32px; }
-    .cta .wrap { padding-top: 64px; padding-bottom: 64px; }
+    .nav-links .txt { display: none; }
+    .hero { padding-top: 16px; gap: 24px; padding-bottom: 56px; }
+    .lead { font-size: 17px; }
+    .how .wrap { padding-top: 64px; padding-bottom: 64px; }
+    .cta .wrap { padding-top: 72px; padding-bottom: 72px; }
+    .rack-head { margin-bottom: 24px; }
   }
 </style>
 </head>
 <body>
 
-<!-- Dibujos de las camisas (se reutilizan en toda la página) -->
+<!-- Dibujos de las camisas y el gancho (se reutilizan en toda la página) -->
 <svg class="sr-defs" aria-hidden="true" focusable="false">
   <defs>
     <pattern id="plaid" width="24" height="24" patternUnits="userSpaceOnUse">
@@ -127,8 +188,12 @@
     <pattern id="print" width="22" height="22" patternUnits="userSpaceOnUse">
       <rect width="22" height="22" fill="#1F1F1F"/>
       <circle cx="5" cy="6" r="2.2" fill="#E8E4DC"/>
-      <path d="M14 14 l3 -3 l3 3 l-3 3 z" fill="#C9A86A"/>
+      <path d="M14 14 l3 -3 l3 3 l-3 3 z" fill="#FFC94A"/>
     </pattern>
+    <g id="hanger" fill="none" stroke="#1B1F3B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M100 -64 C108 -64 112 -58 111 -52 C110 -46 104 -44 100 -40 L100 -30"/>
+      <path d="M100 -30 L50 20 M100 -30 L150 20"/>
+    </g>
     <symbol id="shirt-long" viewBox="0 0 200 220">
       <path d="M78 18 L42 32 L20 170 L40 174 L56 84 L56 205 Q100 212 144 205 L144 84 L160 174 L180 170 L158 32 L122 18 Q100 30 78 18 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.6" stroke-linejoin="round"/>
       <path d="M100 40 L100 207" stroke="var(--line)" stroke-width="1.4"/>
@@ -157,7 +222,7 @@
   </defs>
 </svg>
 
-<p class="topbar">Pedidos por WhatsApp · Te ayudamos con tu talla</p>
+<p class="topbar">Pide por WhatsApp y te ayudamos con tu talla</p>
 
 <header>
   <div class="wrap nav">
@@ -165,7 +230,7 @@
     <nav class="nav-links" aria-label="Principal">
       <a href="#coleccion" class="txt">Colección</a>
       <a href="#comprar" class="txt">Cómo comprar</a>
-      <a href="#pedido" class="btn btn-dark" data-wa="Hola LUZTEN, quiero hacer un pedido">Pedir por WhatsApp</a>
+      <a href="#pedido" class="btn btn-ink" data-wa="Hola LUZTEN, quiero hacer un pedido">Pedir por WhatsApp</a>
     </nav>
   </div>
 </header>
@@ -173,20 +238,25 @@
 <main>
   <section id="inicio" class="wrap hero">
     <div class="hero-text">
-      <p class="eyebrow">Nueva colección</p>
-      <h1>Camisas que se sienten tan bien como se ven.</h1>
-      <p class="lead">Diseños para el día a día y para las ocasiones que importan. Elige la tuya y pídela por WhatsApp en minutos.</p>
-      <div class="hero-ctas">
-        <a href="#coleccion" class="btn btn-dark">Ver colección</a>
+      <h1 style="--j:0">Camisas que se sienten tan bien como se ven.</h1>
+      <p class="lead" style="--j:1">Diseños para el día a día y para las ocasiones que importan. Elige la tuya y pídela por WhatsApp en minutos.</p>
+      <div class="hero-ctas" style="--j:2">
+        <a href="#coleccion" class="btn btn-ink">Ver colección</a>
         <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero hacer un pedido">Pedir por WhatsApp</a>
       </div>
     </div>
-    <div class="hero-art">
-      <svg viewBox="0 0 600 640" role="img" aria-label="Tres camisas LUZTEN: arena, denim y blanca">
-        <use href="#shirt-long" x="20" y="90" width="330" height="363" transform="rotate(-9 185 270)" style="--fill:#D9C7A7;--line:#8C7655"/>
-        <use href="#shirt-long" x="250" y="70" width="330" height="363" transform="rotate(8 415 250)" style="--fill:#5B7BA6;--line:#2E4466"/>
-        <use href="#shirt-long" x="125" y="200" width="350" height="385" style="--fill:#F7F5EF;--line:#9C978C"/>
-      </svg>
+    <div class="hero-art" role="img" aria-label="Tres camisas LUZTEN colgadas de un riel: arena, denim y blanca">
+      <div class="hero-glow"></div>
+      <div class="hero-rail"></div>
+      <div class="drop d1" style="--i:0"><div class="swing"><div class="sway">
+        <svg viewBox="0 -66 200 286" aria-hidden="true"><use href="#hanger"/><use href="#shirt-long" width="200" height="220" style="--fill:#D9C7A7;--line:#8C7655"/></svg>
+      </div></div></div>
+      <div class="drop d2" style="--i:1"><div class="swing"><div class="sway">
+        <svg viewBox="0 -66 200 286" aria-hidden="true"><use href="#hanger"/><use href="#shirt-long" width="200" height="220" style="--fill:#5B7BA6;--line:#2E4466"/></svg>
+      </div></div></div>
+      <div class="drop d3" style="--i:2"><div class="swing"><div class="sway">
+        <svg viewBox="0 -66 200 286" aria-hidden="true"><use href="#hanger"/><use href="#shirt-long" width="200" height="220" style="--fill:#F7F5EF;--line:#9C978C"/></svg>
+      </div></div></div>
     </div>
   </section>
 
@@ -198,63 +268,94 @@
     </div>
   </section>
 
-  <section id="coleccion" class="wrap block">
-    <div class="block-head">
-      <h2>La colección</h2>
-      <p>Escríbenos para confirmar tallas y colores disponibles.</p>
-    </div>
-    <div class="grid">
-      <article class="card">
-        <div class="card-art"><svg viewBox="0 0 200 220" role="img" aria-label="Camisa Oxford blanca"><use href="#shirt-long" style="--fill:#F7F5EF;--line:#9C978C"/></svg></div>
-        <div class="card-row"><h3>Camisa Oxford</h3><span class="price">Consulta precio</span></div>
-        <p>Blanca · Manga larga</p>
-        <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero la Camisa Oxford blanca. ¿Qué tallas tienen?">Pedir esta camisa</a>
-      </article>
-      <article class="card">
-        <div class="card-art"><svg viewBox="0 0 200 220" role="img" aria-label="Camisa de lino color arena"><use href="#shirt-long" style="--fill:#D9C7A7;--line:#8C7655"/></svg></div>
-        <div class="card-row"><h3>Camisa de lino</h3><span class="price">Consulta precio</span></div>
-        <p>Arena · Manga larga</p>
-        <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero la Camisa de lino arena. ¿Qué tallas tienen?">Pedir esta camisa</a>
-      </article>
-      <article class="card">
-        <div class="card-art"><svg viewBox="0 0 200 220" role="img" aria-label="Camisa a cuadros verde y azul"><use href="#shirt-long" style="--fill:url(#plaid);--line:#1C2F3F"/></svg></div>
-        <div class="card-row"><h3>Camisa a cuadros</h3><span class="price">Consulta precio</span></div>
-        <p>Verde y azul · Manga larga</p>
-        <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero la Camisa a cuadros verde y azul. ¿Qué tallas tienen?">Pedir esta camisa</a>
-      </article>
-      <article class="card">
-        <div class="card-art"><svg viewBox="0 0 200 220" role="img" aria-label="Camisa denim azul"><use href="#shirt-long" style="--fill:#5B7BA6;--line:#2E4466"/></svg></div>
-        <div class="card-row"><h3>Camisa denim</h3><span class="price">Consulta precio</span></div>
-        <p>Azul medio · Manga larga</p>
-        <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero la Camisa denim azul. ¿Qué tallas tienen?">Pedir esta camisa</a>
-      </article>
-      <article class="card">
-        <div class="card-art"><svg viewBox="0 0 200 220" role="img" aria-label="Camisa estampada negra de manga corta"><use href="#shirt-short" style="--fill:url(#print);--line:#000000"/></svg></div>
-        <div class="card-row"><h3>Camisa estampada</h3><span class="price">Consulta precio</span></div>
-        <p>Negra · Manga corta</p>
-        <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero la Camisa estampada negra. ¿Qué tallas tienen?">Pedir esta camisa</a>
-      </article>
-      <article class="card">
-        <div class="card-art"><svg viewBox="0 0 200 220" role="img" aria-label="Camisa blanca de cuello mao"><use href="#shirt-mao" style="--fill:#F7F5EF;--line:#9C978C"/></svg></div>
-        <div class="card-row"><h3>Camisa cuello mao</h3><span class="price">Consulta precio</span></div>
-        <p>Blanca · Manga larga</p>
-        <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero la Camisa cuello mao blanca. ¿Qué tallas tienen?">Pedir esta camisa</a>
-      </article>
+  <section id="coleccion" class="rack" aria-label="La colección">
+    <div class="rack-sticky">
+      <div class="wrap rack-head">
+        <div>
+          <h2>La colección</h2>
+          <p class="hint-motion">Sigue bajando para recorrer el perchero.</p>
+          <p class="hint-static">Desliza para ver todas las camisas.</p>
+        </div>
+        <span class="rack-count" aria-live="polite">1 de 6</span>
+      </div>
+      <div class="rack-stage">
+        <div class="rack-light" aria-hidden="true"></div>
+        <div class="rack-rail" aria-hidden="true"></div>
+        <div class="rack-track">
+          <article class="rack-item">
+            <div class="sway"><svg viewBox="0 -66 200 286" preserveAspectRatio="xMidYMin meet" role="img" aria-label="Camisa Oxford blanca"><use href="#hanger"/><use href="#shirt-long" width="200" height="220" style="--fill:#F7F5EF;--line:#9C978C"/></svg></div>
+            <div class="rack-info">
+              <h3>Camisa Oxford</h3>
+              <p>Blanca, manga larga</p>
+              <span class="price">Consulta el precio</span>
+              <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero la Camisa Oxford blanca. ¿Qué tallas tienen?">Pedir esta camisa</a>
+            </div>
+          </article>
+          <article class="rack-item">
+            <div class="sway"><svg viewBox="0 -66 200 286" preserveAspectRatio="xMidYMin meet" role="img" aria-label="Camisa de lino color arena"><use href="#hanger"/><use href="#shirt-long" width="200" height="220" style="--fill:#D9C7A7;--line:#8C7655"/></svg></div>
+            <div class="rack-info">
+              <h3>Camisa de lino</h3>
+              <p>Arena, manga larga</p>
+              <span class="price">Consulta el precio</span>
+              <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero la Camisa de lino arena. ¿Qué tallas tienen?">Pedir esta camisa</a>
+            </div>
+          </article>
+          <article class="rack-item">
+            <div class="sway"><svg viewBox="0 -66 200 286" preserveAspectRatio="xMidYMin meet" role="img" aria-label="Camisa a cuadros verde y azul"><use href="#hanger"/><use href="#shirt-long" width="200" height="220" style="--fill:url(#plaid);--line:#1C2F3F"/></svg></div>
+            <div class="rack-info">
+              <h3>Camisa a cuadros</h3>
+              <p>Verde y azul, manga larga</p>
+              <span class="price">Consulta el precio</span>
+              <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero la Camisa a cuadros verde y azul. ¿Qué tallas tienen?">Pedir esta camisa</a>
+            </div>
+          </article>
+          <article class="rack-item">
+            <div class="sway"><svg viewBox="0 -66 200 286" preserveAspectRatio="xMidYMin meet" role="img" aria-label="Camisa denim azul"><use href="#hanger"/><use href="#shirt-long" width="200" height="220" style="--fill:#5B7BA6;--line:#2E4466"/></svg></div>
+            <div class="rack-info">
+              <h3>Camisa denim</h3>
+              <p>Azul medio, manga larga</p>
+              <span class="price">Consulta el precio</span>
+              <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero la Camisa denim azul. ¿Qué tallas tienen?">Pedir esta camisa</a>
+            </div>
+          </article>
+          <article class="rack-item">
+            <div class="sway"><svg viewBox="0 -66 200 286" preserveAspectRatio="xMidYMin meet" role="img" aria-label="Camisa estampada negra de manga corta"><use href="#hanger"/><use href="#shirt-short" width="200" height="220" style="--fill:url(#print);--line:#000000"/></svg></div>
+            <div class="rack-info">
+              <h3>Camisa estampada</h3>
+              <p>Negra, manga corta</p>
+              <span class="price">Consulta el precio</span>
+              <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero la Camisa estampada negra. ¿Qué tallas tienen?">Pedir esta camisa</a>
+            </div>
+          </article>
+          <article class="rack-item">
+            <div class="sway"><svg viewBox="0 -66 200 286" preserveAspectRatio="xMidYMin meet" role="img" aria-label="Camisa blanca de cuello mao"><use href="#hanger"/><use href="#shirt-mao" width="200" height="220" style="--fill:#F7F5EF;--line:#9C978C"/></svg></div>
+            <div class="rack-info">
+              <h3>Camisa cuello mao</h3>
+              <p>Blanca, manga larga</p>
+              <span class="price">Consulta el precio</span>
+              <a href="#pedido" class="btn btn-line" data-wa="Hola LUZTEN, quiero la Camisa cuello mao blanca. ¿Qué tallas tienen?">Pedir esta camisa</a>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="rack-bar" aria-hidden="true"><span></span></div>
     </div>
   </section>
 
   <section id="comprar" class="how">
-    <div class="wrap block">
+    <div class="wrap">
       <h2>Comprar es así de fácil</h2>
       <div class="steps">
-        <div class="step"><span class="n">01</span><h3>Elige tu camisa</h3><p>Mira la colección y escoge el modelo, el color y la talla.</p></div>
-        <div class="step"><span class="n">02</span><h3>Escríbenos</h3><p>Mándanos un WhatsApp con lo que elegiste. Te confirmamos disponibilidad y total.</p></div>
-        <div class="step"><span class="n">03</span><h3>Recíbela</h3><p>Pagas como prefieras y te la enviamos.</p></div>
+        <div class="steps-line" aria-hidden="true"><span></span></div>
+        <div class="step"><span class="n">1</span><h3>Elige tu camisa</h3><p>Mira la colección y escoge el modelo, el color y la talla.</p></div>
+        <div class="step"><span class="n">2</span><h3>Escríbenos</h3><p>Mándanos un WhatsApp con lo que elegiste. Te confirmamos disponibilidad y total.</p></div>
+        <div class="step"><span class="n">3</span><h3>Recíbela</h3><p>Pagas como prefieras y te la enviamos.</p></div>
       </div>
     </div>
   </section>
 
   <section id="pedido" class="cta">
+    <div class="cta-glow" aria-hidden="true"></div>
     <div class="wrap">
       <div class="cta-text">
         <h2>¿Ya elegiste? Escríbenos y te la apartamos.</h2>
@@ -273,7 +374,7 @@
 <footer>
   <div class="wrap">
     <span class="brand">LUZTEN</span>
-    <span>Colombia · © <span id="year">2026</span> LUZTEN</span>
+    <span>Colombia, © <span id="year">2026</span> LUZTEN</span>
   </div>
 </footer>
 
@@ -290,10 +391,10 @@
     instagram: ""
   };
 
+  /* Contacto */
   (function () {
     const wa = (LUZTEN.whatsapp || "").replace(/\D/g, "");
     const ig = (LUZTEN.instagram || "").replace(/^@/, "").trim();
-
     if (wa) {
       document.querySelectorAll("[data-wa]").forEach(function (a) {
         a.href = "https://wa.me/" + wa + "?text=" + encodeURIComponent(a.dataset.wa);
@@ -319,6 +420,118 @@
     }
     if (wa || ig) document.getElementById("soon-line").hidden = true;
     document.getElementById("year").textContent = new Date().getFullYear();
+  })();
+
+  /* Movimiento: el perchero avanza al bajar y las camisas se mecen */
+  (function () {
+    const root = document.documentElement;
+    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const rack = document.querySelector(".rack");
+    const sticky = rack.querySelector(".rack-sticky");
+    const track = rack.querySelector(".rack-track");
+    const items = Array.prototype.slice.call(track.querySelectorAll(".rack-item"));
+    const counter = rack.querySelector(".rack-count");
+    const bar = rack.querySelector(".rack-bar span");
+    const steps = document.querySelector(".steps");
+    const heroSways = Array.prototype.slice.call(document.querySelectorAll(".hero .sway"));
+    const rackSways = items.map(function (it) { return it.querySelector(".sway"); });
+    const springs = heroSways.concat(rackSways).map(function (el, k) {
+      return { el: el, hero: k < heroSways.length, a: 0, v: 0, k: 0.016 + (k % 3) * 0.005, dir: k % 2 ? 1 : -1 };
+    });
+
+    let motion = root.classList.contains("js-motion");
+    let dist = 0, lastX = 0, lastY = window.scrollY, first = true, queued = false;
+
+    function measure() {
+      if (!motion) { rack.style.height = ""; return; }
+      const a = items[0], b = items[items.length - 1];
+      dist = (b.offsetLeft + b.offsetWidth / 2) - (a.offsetLeft + a.offsetWidth / 2);
+      rack.style.height = (sticky.offsetHeight + dist) + "px";
+    }
+
+    function reset() {
+      rack.style.height = "";
+      track.style.transform = "";
+      bar.style.transform = "";
+      steps.style.removeProperty("--p");
+      items.forEach(function (it) { it.style.removeProperty("--d"); });
+      springs.forEach(function (s) { s.a = 0; s.v = 0; s.el.style.transform = ""; });
+    }
+
+    function frame() {
+      queued = false;
+      if (!motion) return;
+      const vh = window.innerHeight;
+      const vw = sticky.clientWidth;
+      const top = rack.getBoundingClientRect().top;
+      const p = dist ? Math.min(1, Math.max(0, -top / dist)) : 0;
+      const x = -p * dist;
+
+      track.style.transform = "translate3d(" + x.toFixed(1) + "px,0,0)";
+      bar.style.transform = "scaleX(" + p.toFixed(3) + ")";
+      const idx = Math.round(p * (items.length - 1)) + 1;
+      const label = idx + " de " + items.length;
+      if (counter.textContent !== label) counter.textContent = label;
+      items.forEach(function (it) {
+        const c = it.offsetLeft + x + it.offsetWidth / 2;
+        const d = Math.min(1, Math.abs(c - vw / 2) / (vw * 0.5));
+        it.style.setProperty("--d", d.toFixed(3));
+      });
+
+      const sr = steps.getBoundingClientRect();
+      const sp = Math.min(1, Math.max(0, (vh * 0.85 - sr.top) / (sr.height * 0.9)));
+      steps.style.setProperty("--p", sp.toFixed(3));
+
+      const y = window.scrollY;
+      const dx = first ? 0 : x - lastX;
+      const dy = first ? 0 : y - lastY;
+      first = false; lastX = x; lastY = y;
+
+      let active = false;
+      springs.forEach(function (s) {
+        const push = s.hero ? dy * 0.004 * s.dir : dx * 0.012;
+        s.v += push - s.k * s.a;
+        s.v *= 0.94;
+        s.a = Math.max(-16, Math.min(16, s.a + s.v));
+        if (Math.abs(s.a) < 0.01 && Math.abs(s.v) < 0.005) { s.a = 0; s.v = 0; }
+        else active = true;
+        s.el.style.transform = s.a ? "rotate(" + s.a.toFixed(2) + "deg)" : "";
+      });
+      if (active) request();
+    }
+
+    function request() {
+      if (!queued) { queued = true; window.requestAnimationFrame(frame); }
+    }
+
+    function refresh() { measure(); request(); }
+
+    /* Al llegar con el teclado a una camisa, el perchero la trae al centro */
+    track.addEventListener("focusin", function (e) {
+      if (!motion) return;
+      const it = e.target.closest(".rack-item");
+      if (!it) return;
+      sticky.scrollLeft = 0;
+      track.scrollLeft = 0;
+      const i = items.indexOf(it);
+      const target = rack.getBoundingClientRect().top + window.scrollY + (i / (items.length - 1)) * dist;
+      window.scrollTo({ top: target, behavior: "instant" });
+    });
+
+    window.addEventListener("scroll", request, { passive: true });
+    window.addEventListener("resize", refresh);
+    window.addEventListener("load", refresh);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(refresh);
+    const onChange = function () {
+      motion = !mq.matches;
+      root.classList.toggle("js-motion", motion);
+      if (!motion) reset();
+      first = true;
+      refresh();
+    };
+    if (mq.addEventListener) mq.addEventListener("change", onChange);
+    else if (mq.addListener) mq.addListener(onChange);
+    refresh();
   })();
 </script>
 </body>
