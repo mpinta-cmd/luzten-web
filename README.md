@@ -9,7 +9,7 @@ Abre `index.html` y busca el bloque **CONFIGURACIÓN** al final del archivo:
 ```js
 const LUZTEN = {
   whatsapp: "",   // con indicativo, sin + ni espacios. Ej: "573001234567"
-  instagram: ""   // sin @. Ej: "luzten.co"
+  instagram: "luz__ten"   // sin @
 };
 ```
 
@@ -17,7 +17,7 @@ Cuando pones el número, todos los botones de pedido abren WhatsApp con el mensa
 
 ## Cómo cambiar precios y camisas
 
-Cada camisa es un bloque `<article class="card">` en la sección `#coleccion`. Cambia el nombre (`<h3>`), el precio (`<span class="price">`), la descripción (`<p>`) y el mensaje de WhatsApp (`data-wa`).
+Cada camisa es un bloque `<article class="rack-item">` en la sección `#coleccion`, con su foto de frente y de espalda en la carpeta `img/`. Cambia el nombre (`<h3>`), el precio (`<span class="price">`), la descripción (`<p>`) y el mensaje de pedido (`data-wa`).
 
 ## Dominio propio (www.luzten.com)
 
