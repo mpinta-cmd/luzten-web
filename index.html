@@ -141,6 +141,10 @@
   .cta-box a:focus-visible, .cta .btn:focus-visible { outline-color: var(--light); }
   .cta .btn { margin-top: 8px; background: var(--light); color: var(--ink); }
   .cta .btn:hover { background: #FFFFFF; color: var(--ink); }
+  .cta .btn.alt { background: transparent; color: #FFFFFF; border: 1.5px solid rgba(255, 255, 255, .7); }
+  .cta .btn.alt:hover { background: #FFFFFF; color: var(--ink); }
+  footer a { color: #FFFFFF; }
+  footer a:focus-visible { outline-color: var(--light); }
 
   footer { background: var(--ink); color: #B9BED3; border-top: 1px solid #2C3157; }
   footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding-top: 32px; padding-bottom: 32px; font-size: 14px; }
@@ -366,6 +370,7 @@
         <p id="ig-line" hidden><strong>Instagram:</strong> <a id="ig-link" href="#pedido" target="_blank" rel="noopener"></a></p>
         <p id="soon-line">Muy pronto publicaremos aquí nuestros canales para pedidos.</p>
         <a href="#pedido" id="wa-main" class="btn" data-wa="Hola LUZTEN, quiero hacer un pedido" hidden>Escribir por WhatsApp</a>
+        <a href="#pedido" id="ig-main" class="btn" target="_blank" rel="noopener" hidden>Escríbenos por Instagram</a>
       </div>
     </div>
   </section>
@@ -374,6 +379,7 @@
 <footer>
   <div class="wrap">
     <span class="brand">LUZTEN</span>
+    <a id="ig-foot" href="#pedido" target="_blank" rel="noopener" hidden></a>
     <span>Colombia, © <span id="year">2026</span> LUZTEN</span>
   </div>
 </footer>
@@ -388,7 +394,7 @@
   ================================================== */
   const LUZTEN = {
     whatsapp: "",
-    instagram: ""
+    instagram: "luz__ten"
   };
 
   /* Contacto */
@@ -415,8 +421,17 @@
     if (ig) {
       const link = document.getElementById("ig-link");
       link.textContent = "@" + ig;
-      link.href = "https://instagram.com/" + encodeURIComponent(ig);
+      const profile = "https://www.instagram.com/" + encodeURIComponent(ig) + "/";
+      link.href = profile;
       document.getElementById("ig-line").hidden = false;
+      const igMain = document.getElementById("ig-main");
+      igMain.href = profile;
+      igMain.hidden = false;
+      if (wa) igMain.classList.add("alt");
+      const foot = document.getElementById("ig-foot");
+      foot.textContent = "Instagram @" + ig;
+      foot.href = profile;
+      foot.hidden = false;
     }
     if (wa || ig) document.getElementById("soon-line").hidden = true;
     document.getElementById("year").textContent = new Date().getFullYear();
